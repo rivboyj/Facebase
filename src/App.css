@@ -1,0 +1,143 @@
+.App {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, rgba(14, 165, 233, 0.4), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(192, 132, 252, 0.4), transparent 50%),
+    #0f172a;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 1.5rem 1.5rem;
+  gap: 2rem;
+}
+
+.App__header {
+  display: flex;
+  justify-content: center;
+}
+
+.App__brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.75rem;
+  border-radius: 1.5rem;
+  background: rgba(15, 23, 42, 0.75);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+.App__logo {
+  height: 3rem;
+  width: 3rem;
+  display: grid;
+  place-items: center;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #3b82f6 0%, #a855f7 100%);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.App__brand h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.App__brand p {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  color: rgba(226, 232, 240, 0.8);
+}
+
+.App__main {
+  flex: 1;
+  display: grid;
+  gap: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.Tabs ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.Tabs__tab {
+  width: 100%;
+  height: 100%;
+  border: none;
+  text-align: left;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: rgba(15, 23, 42, 0.65);
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.35);
+  transition: transform 200ms ease, box-shadow 200ms ease, background 200ms ease;
+}
+
+.Tabs__tab:hover,
+.Tabs__tab:focus-visible {
+  transform: translateY(-4px);
+  outline: none;
+  box-shadow: 0 24px 40px rgba(15, 23, 42, 0.45);
+}
+
+.Tabs__tab--active {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.9), rgba(168, 85, 247, 0.9));
+  box-shadow: 0 24px 45px rgba(59, 130, 246, 0.45);
+}
+
+.Tabs__label {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.Tabs__description {
+  font-size: 0.9rem;
+  color: rgba(226, 232, 240, 0.75);
+}
+
+.Tabs__tab--active .Tabs__description {
+  color: rgba(248, 250, 252, 0.9);
+}
+
+.Tabs__panel {
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background: rgba(15, 23, 42, 0.7);
+  box-shadow: inset 0 1px 0 rgba(148, 163, 184, 0.2), 0 20px 35px rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(12px);
+}
+
+.Tabs__panel h2 {
+  margin-top: 0;
+  font-size: 1.75rem;
+}
+
+.Tabs__panel p {
+  line-height: 1.6;
+  color: rgba(226, 232, 240, 0.85);
+}
+
+.App__footer {
+  text-align: center;
+  color: rgba(148, 163, 184, 0.7);
+}
+
+@media (max-width: 600px) {
+  .App {
+    padding: 2rem 1rem 1rem;
+  }
+
+  .Tabs ul {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
